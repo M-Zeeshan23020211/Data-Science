@@ -25,7 +25,7 @@ Imagine you have red and blue dots scattered on a sheet of paper, and you want t
 An SVM says: **pick the line that stays as far away from both groups as possible.** Think of it as drawing the widest possible street between the two groups, with the line running down the middle. That empty space is called the **margin**. A wide margin means the model is more confident and tends to work better on new data it hasn't seen.
 
 Only the dots closest to the street actually matter. Those dots sit right on the edge of the margin and are called **support vectors**. If you deleted every other dot, the line wouldn't move at all. If you moved a support vector, the line would shift. So the model is defined by a handful of critical points rather than the whole dataset.
-![SVM ](https://github.com/M-Zeeshan23020211/Data-Science/blob/2dd6453fc1fd8cca5e545734393fc79f75b6ba65/Machine%20Learning/SVM%2BSVR/SVM%20(Classification).PNG)
+![SVM ](https://github.com/M-Zeeshan23020211/Data-Science/blob/2dd6453fc1fd8cca5e545734393fc79f75b6ba65/Machine%20Learning/SVM%2BSVR/images.png)
 
 ## SVM for Classification
 
@@ -49,6 +49,8 @@ Sometimes no straight line can separate the groups. For example, blue dots clust
 The SVM trick is to **lift the data into a higher dimension** where it becomes separable. In the ring example, add a third dimension based on distance from the center: blue dots sit low, red dots sit high, and a flat sheet can slice between them. Looking back down at the original 2D picture, that flat sheet becomes a circular boundary.
 
 The clever part is the **kernel trick**. Actually computing all those extra dimensions would be expensive, but a kernel function lets the SVM behave as if it had done the lifting, without doing the work. You just pick a kernel and the SVM handles the rest.
+
+![SVM ](https://github.com/M-Zeeshan23020211/Data-Science/blob/2dd6453fc1fd8cca5e545734393fc79f75b6ba65/Machine%20Learning/SVM%2BSVR/SVM%20(Classification).PNG)
 
 Common kernels:
 
