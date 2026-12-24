@@ -1,1 +1,1 @@
-in this i will upload the datasets on kaggle with practice
+Just Go through the notebook and try to understand Anomaly Detection in Industrial Equipment
